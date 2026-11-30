@@ -1,0 +1,6 @@
+{
+  "name": "Perfusio — Clinical Infusion Rate Calculator",
+  "description": "High-precision multilingual (French, Arabic, English) IV infusion rate calculator in mL/h with customizable units, medical safety guardrails, and local calculation history for nursing staff.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
